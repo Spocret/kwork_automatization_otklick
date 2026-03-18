@@ -1,0 +1,13 @@
+services:
+  kwork-bot:
+    build: .
+    container_name: kwork-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./cookies.json:/app/cookies.json:ro
+      - ./kwork_orders.db:/app/kwork_orders.db
+    # If you want to see browser (debug), change browser.py headless=False and add:
+    # shm_size: "1gb"
+

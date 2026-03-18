@@ -1,0 +1,11 @@
+# Browser automation
+playwright>=1.40.0
+playwright-stealth>=2.0.2
+
+# Async HTTP (OpenRouter, Telegram)
+httpx>=0.27.0
+
+# Config
+python-dotenv>=1.0.0
+
+# Standard library used: sqlite3, logging, asyncio, random, json, html
